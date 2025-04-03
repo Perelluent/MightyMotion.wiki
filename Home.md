@@ -85,14 +85,18 @@ Personas de cualquier edad interesadas en mejorar su estado físico.
 
 
 #### 3. Pantalla principal
+![image](https://github.com/user-attachments/assets/f1d274cc-938b-4f43-840d-b0d3c6c43e34)
+
 
 ![image](https://github.com/user-attachments/assets/a2ed9bdb-0964-4c4f-898f-e2c80f6d2ede)
 - **Botón "Alumnos"**: Carga los alumnos desde la base de datos.
+
 ![image](https://github.com/user-attachments/assets/e1992a8f-9f11-4990-8c4d-08a914758093)
 - **Botón "Añadir Workout"**: Agrega un nuevo entrenamiento al usuario seleccionado.
+
 ![image](https://github.com/user-attachments/assets/c0c6f01f-948b-48dd-a8eb-8c3306a4b128)
 - **Botón "Eliminar Workout"**: Elimina el entrenamiento seleccionado.
-![image](https://github.com/user-attachments/assets/f1d274cc-938b-4f43-840d-b0d3c6c43e34)
+
 
 
 #### 4. Pantalla "Añadir Workout"
