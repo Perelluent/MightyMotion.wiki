@@ -85,6 +85,7 @@ Personas de cualquier edad interesadas en mejorar su estado físico.
 
 
 #### 3. Pantalla principal
+
 ![image](https://github.com/user-attachments/assets/a2ed9bdb-0964-4c4f-898f-e2c80f6d2ede)
 - **Botón "Alumnos"**: Carga los alumnos desde la base de datos.
 ![image](https://github.com/user-attachments/assets/e1992a8f-9f11-4990-8c4d-08a914758093)
