@@ -2,7 +2,7 @@
 
 ## MightyMotion
 
-**Versión 1.1**  
+**Versión 1.0**  
 **Creado por Pere Garcias Ferrer**  
 **Fecha: 23/10/2024**  
 
