@@ -76,17 +76,31 @@ Personas de cualquier edad interesadas en mejorar su estado físico.
 #### 1. Pantalla de inicio
 - Permite iniciar sesión o registrar un nuevo usuario.
 - Acceso a la barra de menú con opciones "Archivo" y "Ayuda".
+![image](https://github.com/user-attachments/assets/f5512be5-b237-406d-92c1-8824b632f292)
+
 
 #### 2. Pantalla de alta de usuario
 - Permite registrar nuevos usuarios (alumno o entrenador).
+![image](https://github.com/user-attachments/assets/3a2c7e77-a396-4cea-b882-d766c5ae716f)
+
 
 #### 3. Pantalla principal
+![image](https://github.com/user-attachments/assets/a2ed9bdb-0964-4c4f-898f-e2c80f6d2ede)
 - **Botón "Alumnos"**: Carga los alumnos desde la base de datos.
+![image](https://github.com/user-attachments/assets/e1992a8f-9f11-4990-8c4d-08a914758093)
 - **Botón "Añadir Workout"**: Agrega un nuevo entrenamiento al usuario seleccionado.
+![image](https://github.com/user-attachments/assets/c0c6f01f-948b-48dd-a8eb-8c3306a4b128)
 - **Botón "Eliminar Workout"**: Elimina el entrenamiento seleccionado.
+![image](https://github.com/user-attachments/assets/f1d274cc-938b-4f43-840d-b0d3c6c43e34)
+
 
 #### 4. Pantalla "Añadir Workout"
+-**Botón "Añadir "**: Por implementar.
+![image](https://github.com/user-attachments/assets/9283e03d-4b46-4df2-84f4-79d36013eecf)
+
 - Muestra los entrenamientos asignados y permite agregar nuevos.
+![image](https://github.com/user-attachments/assets/24d31f39-9056-4a0f-8137-b5ada2401f7c)
+
 
 ### Fuentes externas
 - La aplicación usa el componente [miComponente](https://github.com/Perelluent) para la descarga de imágenes desde una base de datos externa.
